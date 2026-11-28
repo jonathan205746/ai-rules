@@ -488,7 +488,3 @@ mkdir -p configs/your-tech/rules
 5. Submit a PR
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for details on skills structure.
-
-## License
-
-MIT © Mehdi Chaabi
